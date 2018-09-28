@@ -15,6 +15,6 @@ $ docker logs --tail 5 [container] # Visualiser les logs d'un conteneur (les 5 d
 
 
  Sauvegarde des Images
-docker save --output image.tar ImageID-or-Name<br>
-docker image prune -fa<br>
-docker load --input image.tar<br>
+$ docker save --output image.tar ImageID-or-Name<br>
+$ docker image prune -fa<br>
+$ docker load --input image.tar<br>
