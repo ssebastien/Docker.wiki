@@ -13,7 +13,8 @@ $ docker history [image] # Visualiser l'ensemble des couches d'une image<br>
 $ docker logs --tail 5 [container] # Visualiser les logs d'un conteneur (les 5 dernières lignes)<br>
 
 
-# Sauvegarde des Images
+
+ Sauvegarde des Images
 docker save --output image.tar ImageID-or-Name
 docker image prune -fa
 docker load --input image.tar
